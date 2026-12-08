@@ -280,6 +280,7 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-07** · [Shopware 6.7.17.0 lets MCP clients log in with OAuth and serves llms.txt to headless shops](https://developer.shopware.com/release-notes/6.7/6.7.17.0.html) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-6-7-17-mcp-oauth-agent-files/)
 - **2026-12-03** · [New York’s financial regulator asks how AI agents prove the customer said yes](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI) · [Analysis](https://www.agentic-commerce.sh/en/news/new-york-dfs-ai-agents-consumer-authorization-rfi/)
 - **2026-12-03** · [Microsoft Clarity: about 1 in 500 AI agent sessions included a purchase](https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday) · [Analysis](https://www.agentic-commerce.sh/en/news/microsoft-clarity-ai-agent-sessions-purchase-rates/)
 - **2026-12-03** · [NIQ and Similarweb launch Agentic Commerce Measurement for AI shopping](https://nielseniq.com/global/en/news-center/2026/niq-and-similarweb-advance-agentic-commerce-measurement/) · [Analysis](https://www.agentic-commerce.sh/en/news/niq-similarweb-agentic-commerce-measurement/)
