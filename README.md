@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-07**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-09**.
 
 ## Contents
 
@@ -280,6 +280,12 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-09** · [Agentic Commerce Commons: Siri co-founder wants separate buyer and seller agents for shopping](https://www.financialcontent.com/article/bizwire-2026-12-9-new-agentic-commerce-commons-to-establish-open-standards-for-agent-based-shopping) · [Analysis](https://www.agentic-commerce.sh/en/news/agentic-commerce-commons-buyer-seller-agents-standard/)
+- **2026-12-09** · [Giga Envoy: an AI shopping agent that operates the retailer’s own app](https://www.prweb.com/releases/giga-launches-envoy-the-ai-shopping-agent-for-every-retailer-302961940.html) · [Analysis](https://www.agentic-commerce.sh/en/news/giga-envoy-ai-shopping-agent-retailer-app/)
+- **2026-12-09** · [Shopware Agentic Commerce 2.0.0-beta.2: the first pre-release you can test](https://github.com/shopware/agentic-commerce/releases/tag/v2.0.0-beta.2) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-agentic-commerce-2-0-0-beta-2-pre-release/)
+- **2026-12-08** · [Bundeskartellamt on AI agents: who controls what a shopping agent recommends?](https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_07_2026_KI-Agentenpapier.html) · [Analysis](https://www.agentic-commerce.sh/en/news/bundeskartellamt-ai-agents-competition-working-paper/)
+- **2026-12-08** · [Botify Agent Journeys lets retailers replay where AI shopping agents get stuck](https://lp.botify.com/agent-journeys) · [Analysis](https://www.agentic-commerce.sh/en/news/botify-agent-journeys-ai-shopping-agent-replay/)
+- **2026-12-07** · [Meta Muse launches in Germany and the EU: MediaMarktSaturn and idealo on board, payment via PayPal or Link](https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/) · [Analysis](https://www.agentic-commerce.sh/en/news/meta-muse-germany-eu-launch-merchants/)
 - **2026-12-07** · [Shopware 6.7.17.0 lets MCP clients log in with OAuth and serves llms.txt to headless shops](https://developer.shopware.com/release-notes/6.7/6.7.17.0.html) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-6-7-17-mcp-oauth-agent-files/)
 - **2026-12-03** · [New York’s financial regulator asks how AI agents prove the customer said yes](https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI) · [Analysis](https://www.agentic-commerce.sh/en/news/new-york-dfs-ai-agents-consumer-authorization-rfi/)
 - **2026-12-03** · [Microsoft Clarity: about 1 in 500 AI agent sessions included a purchase](https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday) · [Analysis](https://www.agentic-commerce.sh/en/news/microsoft-clarity-ai-agent-sessions-purchase-rates/)
