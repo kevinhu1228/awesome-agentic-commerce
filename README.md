@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-09**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-11-09**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-10**.
 
 ## Contents
 
@@ -280,6 +280,9 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-10** · [NRF and PwC launch Trusted Agentic Commerce Initiative: US retailers want a say in the rules](https://nrf.com/media-center/press-releases/nrf-launches-trusted-agentic-commerce-initiative-to-promote-responsible-innovation) · [Analysis](https://www.agentic-commerce.sh/en/news/nrf-trusted-agentic-commerce-initiative-pwc-retailers/)
+- **2026-12-10** · [UCP lets shopping agents ask the merchant: similar, goes with, or replacement](https://github.com/Universal-Commerce-Protocol/ucp/pull/1097) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-catalog-recommendations-similar-complementary-substitute/)
+- **2026-12-09** · [Qlik survey: one in three US holiday shoppers has let AI check out or plans to](https://www.globenewswire.com/news-release/2026/12/09/3418207/0/en/qlik-survey-1-in-3-u-s-holiday-shoppers-have-let-ai-check-out-for-them-or-plan-to-this-season.html) · [Analysis](https://www.agentic-commerce.sh/en/news/qlik-survey-ai-checkout-holiday-shoppers/)
 - **2026-12-09** · [Agentic Commerce Commons: Siri co-founder wants separate buyer and seller agents for shopping](https://www.financialcontent.com/article/bizwire-2026-12-9-new-agentic-commerce-commons-to-establish-open-standards-for-agent-based-shopping) · [Analysis](https://www.agentic-commerce.sh/en/news/agentic-commerce-commons-buyer-seller-agents-standard/)
 - **2026-12-09** · [Giga Envoy: an AI shopping agent that operates the retailer’s own app](https://www.prweb.com/releases/giga-launches-envoy-the-ai-shopping-agent-for-every-retailer-302961940.html) · [Analysis](https://www.agentic-commerce.sh/en/news/giga-envoy-ai-shopping-agent-retailer-app/)
 - **2026-12-09** · [Shopware Agentic Commerce 2.0.0-beta.2: the first pre-release you can test](https://github.com/shopware/agentic-commerce/releases/tag/v2.0.0-beta.2) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-agentic-commerce-2-0-0-beta-2-pre-release/)
