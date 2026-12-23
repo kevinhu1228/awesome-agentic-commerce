@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-21**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-21**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-21**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-22**.
 
 ## Contents
 
@@ -284,12 +284,14 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-22** · [Checkout.com pays for Twin’s WhatsApp shopping assistant: what reaches the shop when an AI agent buys](https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe) · [Analysis](https://www.agentic-commerce.sh/en/news/checkout-com-twin-whatsapp-ai-shopping-assistant-payments/)
 - **2026-12-21** · [Shopware’s MCP gets a state transition tool: an AI assistant can cancel, refund and ship, after a dry run](https://github.com/shopware/shopware/pull/23712) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-state-transition-tool-refunds-dry-run/)
 - **2026-12-21** · [Shopware’s MCP endpoints go stateless by default, and Claude Code needs its toolsets in the URL](https://github.com/shopware/shopware/pull/23706) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-stateless-default-toolsets-claude-code/)
 - **2026-12-21** · [Amazon lets the AI assistant Instinct recommend its products through Alexa for Shopping and keeps the checkout](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) · [Analysis](https://www.agentic-commerce.sh/en/news/amazon-instinct-alexa-for-shopping-ai-assistant/)
 - **2026-12-21** · [Shopware Agentic Commerce now serves UCP for headless sales channels without a domain](https://github.com/shopware/agentic-commerce/pull/477) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-ucp-headless-sales-channel-without-domain/)
 - **2026-12-20** · [ChatGPT and Gemini send shoppers to fake shops: what three studies found and what brands can do](https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-gemini-fake-shops-trend-micro-podqi/)
 - **2026-12-20** · [Meta’s WhatsApp block on rival AI agents: the UK orders access, Israel wins an injunction](https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk) · [Analysis](https://www.agentic-commerce.sh/en/news/meta-whatsapp-ai-agent-block-cma-israel-instinct/)
+- **2026-12-19** · [Adyen survey: 46% in Germany would let AI buy without asking, but only 21% trust it with the detergent](https://www.adyen.com/press-and-media/adyen-research-young-shoppers-trust-ai-to-shop-on-behalf) · [Analysis](https://www.agentic-commerce.sh/en/news/adyen-survey-ai-shopping-without-approval/)
 - **2026-12-19** · [Shopware’s new MCP sync tool lets an AI assistant change hundreds of records and show a dry run first](https://github.com/shopware/shopware/pull/22037) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-sync-tool-bulk-changes-dry-run/)
 - **2026-12-18** · [Fender told AI shopping agents, in the customer's voice, to buy only from Fender](https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/) · [Analysis](https://www.agentic-commerce.sh/en/news/fender-agents-md-ai-shopping-agent-instructions/)
 - **2026-12-18** · [Stripe referral fees: AI shopping agents can bill merchants up to 50% per sale](https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees) · [Analysis](https://www.agentic-commerce.sh/en/news/stripe-shared-payment-tokens-agent-referral-fees/)
@@ -385,7 +387,6 @@ Announcements from the last weeks, each with the original source and a short ana
 - **2026-11-10** · [mate brings a shopping agent into the messaging thread](https://www.einnews.com/pr_news/955148658/mate-launches-text-based-ai-shopping-agent-ahead-of-black-friday) · [Analysis](https://www.agentic-commerce.sh/en/news/mate-shopping-agent-chat/)
 - **2026-11-10** · [ChatGPT Business Hub: Business Agents expand beyond the US](https://openai.com/index/introducing-businesses-chatgpt/) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-business-agents-outside-us/)
 - **2026-11-09** · [What AI says about a brand: Gartner examines how marketing teams respond](https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content) · [Analysis](https://www.agentic-commerce.sh/en/news/gartner-ai-brand-information/)
-- **2026-11-06** · [Shopping by message: Alexa for Shopping moves into the chat](https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop) · [Analysis](https://www.agentic-commerce.sh/en/news/alexa-text/)
 
 ## Books and long reads
 
