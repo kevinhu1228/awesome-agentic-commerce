@@ -284,6 +284,8 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-22** · [OneBank AI Card: what AI agents bought in the first two weeks, and five places where their payments get stuck](https://smartbank.co.jp/news/agenticcommerce_partner/) · [Analysis](https://www.agentic-commerce.sh/en/news/onebank-ai-card-ai-agent-payments-declined/)
+- **2026-12-22** · [UCP adds product condition: new, used or refurbished, and what happens to products that say nothing](https://github.com/Universal-Commerce-Protocol/ucp/pull/1070) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-product-condition-new-used-refurbished/)
 - **2026-12-22** · [Checkout.com pays for Twin’s WhatsApp shopping assistant: what reaches the shop when an AI agent buys](https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe) · [Analysis](https://www.agentic-commerce.sh/en/news/checkout-com-twin-whatsapp-ai-shopping-assistant-payments/)
 - **2026-12-21** · [Shopware’s MCP gets a state transition tool: an AI assistant can cancel, refund and ship, after a dry run](https://github.com/shopware/shopware/pull/23712) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-state-transition-tool-refunds-dry-run/)
 - **2026-12-21** · [Shopware’s MCP endpoints go stateless by default, and Claude Code needs its toolsets in the URL](https://github.com/shopware/shopware/pull/23706) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-stateless-default-toolsets-claude-code/)
