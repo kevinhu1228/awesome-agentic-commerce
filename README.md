@@ -304,11 +304,13 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-25** · [Who pays when an AI agent orders the wrong thing? In Japan, a proposal starts with the AI provider, and shops can owe a share](https://docs.jpai.or.jp/Personal_AI_Agenda_2026_JPAIF.pdf) · [Analysis](https://www.agentic-commerce.sh/en/news/jpaif-japan-ai-agent-wrong-order-liability/)
 - **2026-12-24** · [India asks who is responsible when an AI agent goes too far: what the consultation means for merchants](https://innovateindia.mygov.in/ai-consultation/) · [Analysis](https://www.agentic-commerce.sh/en/news/india-ai-agent-liability-consultation-payments/)
 - **2026-12-24** · [PYMNTS and PayPal: 31% would send their AI shopping agent to another store if their pay later option is missing](https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/) · [Analysis](https://www.agentic-commerce.sh/en/news/pymnts-paypal-bnpl-ai-shopping-agents-survey/)
 - **2026-12-23** · [eBay study: a small AI out-negotiates GPT-5.6 because it knows when to say yes](https://arxiv.org/abs/2612.31168) · [Analysis](https://www.agentic-commerce.sh/en/news/ebay-best-offer-ai-agents-negotiation-study/)
 - **2026-12-23** · [BBVA bars customers from giving bank passwords to AI agents: what that means for your checkout](https://www.eldebate.com/economia/20261226/bbva-incluye-clausula-contratos-blindarse-frente-mal-ia-clientes_495495.html) · [Analysis](https://www.agentic-commerce.sh/en/news/bbva-ai-agents-banking-passwords-clause/)
 - **2026-12-23** · [OpenAI explains how ChatGPT search ranks results: three factors for web pages, a different list for merchants](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-search-ranking-factors-relevance-recency-intent/)
+- **2026-12-22** · [Ask an AI where it’s cheapest and you may get last year’s price: what a small test in Japan found](https://www.afpbb.com/articles/-/3668560) · [Analysis](https://www.agentic-commerce.sh/en/news/ai-assistants-outdated-prices-reiclam-iphone-17-test/)
 - **2026-12-22** · [Mercari lets Meta’s Muse sell for its users: the AI agent can list items and move prices by up to 20%](https://about.mercari.com/press/news/articles/20261222_muse/) · [Analysis](https://www.agentic-commerce.sh/en/news/mercari-meta-muse-ai-agent-sells-listings/)
 - **2026-12-22** · [OneBank AI Card: what AI agents bought in the first two weeks, and five places where their payments get stuck](https://smartbank.co.jp/news/agenticcommerce_partner/) · [Analysis](https://www.agentic-commerce.sh/en/news/onebank-ai-card-ai-agent-payments-declined/)
 - **2026-12-22** · [UCP adds product condition: new, used or refurbished, and what happens to products that say nothing](https://github.com/Universal-Commerce-Protocol/ucp/pull/1070) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-product-condition-new-used-refurbished/)
@@ -416,7 +418,6 @@ Announcements from the last weeks, each with the original source and a short ana
 - **2026-11-10** · [The End of Software as We Know It](https://www.linkedin.com/pulse/end-software-we-know-stefan-hamann-z81he/) · [Analysis](https://www.agentic-commerce.sh/en/news/holodeck/)
 - **2026-11-10** · [mate brings a shopping agent into the messaging thread](https://www.einnews.com/pr_news/955148658/mate-launches-text-based-ai-shopping-agent-ahead-of-black-friday) · [Analysis](https://www.agentic-commerce.sh/en/news/mate-shopping-agent-chat/)
 - **2026-11-10** · [ChatGPT Business Hub: Business Agents expand beyond the US](https://openai.com/index/introducing-businesses-chatgpt/) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-business-agents-outside-us/)
-- **2026-11-09** · [What AI says about a brand: Gartner examines how marketing teams respond](https://www.gartner.com/en/newsroom/press-releases/2026-11-09-gartner-survey-finds-42-percent-of-cmos-are-monitoring-brand-misinformation-in-ai-generated-content) · [Analysis](https://www.agentic-commerce.sh/en/news/gartner-ai-brand-information/)
 
 ## Books and long reads
 
