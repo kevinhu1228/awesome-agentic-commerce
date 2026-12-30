@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-28**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-28**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-28**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-29**.
 
 ## Contents
 
@@ -304,6 +304,7 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-29** · [ABB Bank’s AI assistant now sells electronics: customers in Azerbaijan search and pay with Mastercard Agent Pay in their banking app](https://abb-bank.az/en/xeberler/abb-ve-mastercard-regionda-ilk-agent-esasli-alis-veris-ve-odenis-xidmetini-teqdim-edir) · [Analysis](https://www.agentic-commerce.sh/en/news/abb-bank-mastercard-agent-pay-ai-shopping/)
 - **2026-12-25** · [Who pays when an AI agent orders the wrong thing? In Japan, a proposal starts with the AI provider, and shops can owe a share](https://docs.jpai.or.jp/Personal_AI_Agenda_2026_JPAIF.pdf) · [Analysis](https://www.agentic-commerce.sh/en/news/jpaif-japan-ai-agent-wrong-order-liability/)
 - **2026-12-24** · [India asks who is responsible when an AI agent goes too far: what the consultation means for merchants](https://innovateindia.mygov.in/ai-consultation/) · [Analysis](https://www.agentic-commerce.sh/en/news/india-ai-agent-liability-consultation-payments/)
 - **2026-12-24** · [PYMNTS and PayPal: 31% would send their AI shopping agent to another store if their pay later option is missing](https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/) · [Analysis](https://www.agentic-commerce.sh/en/news/pymnts-paypal-bnpl-ai-shopping-agents-survey/)
@@ -315,6 +316,7 @@ Announcements from the last weeks, each with the original source and a short ana
 - **2026-12-22** · [OneBank AI Card: what AI agents bought in the first two weeks, and five places where their payments get stuck](https://smartbank.co.jp/news/agenticcommerce_partner/) · [Analysis](https://www.agentic-commerce.sh/en/news/onebank-ai-card-ai-agent-payments-declined/)
 - **2026-12-22** · [UCP adds product condition: new, used or refurbished, and what happens to products that say nothing](https://github.com/Universal-Commerce-Protocol/ucp/pull/1070) · [Analysis](https://www.agentic-commerce.sh/en/news/ucp-product-condition-new-used-refurbished/)
 - **2026-12-22** · [Checkout.com pays for Twin’s WhatsApp shopping assistant: what reaches the shop when an AI agent buys](https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe) · [Analysis](https://www.agentic-commerce.sh/en/news/checkout-com-twin-whatsapp-ai-shopping-assistant-payments/)
+- **2026-12-21** · [Stripe now shows merchants which AI agents bought from them, and leaves out the sales an agent only recommended](https://x.com/stripe/status/2135079149178138632) · [Analysis](https://www.agentic-commerce.sh/en/news/stripe-dashboard-agentic-transactions-filter/)
 - **2026-12-21** · [Shopware’s MCP gets a state transition tool: an AI assistant can cancel, refund and ship, after a dry run](https://github.com/shopware/shopware/pull/23712) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-state-transition-tool-refunds-dry-run/)
 - **2026-12-21** · [Shopware’s MCP endpoints go stateless by default, and Claude Code needs its toolsets in the URL](https://github.com/shopware/shopware/pull/23706) · [Analysis](https://www.agentic-commerce.sh/en/news/shopware-mcp-stateless-default-toolsets-claude-code/)
 - **2026-12-21** · [Amazon lets the AI assistant Instinct recommend its products through Alexa for Shopping and keeps the checkout](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) · [Analysis](https://www.agentic-commerce.sh/en/news/amazon-instinct-alexa-for-shopping-ai-assistant/)
@@ -408,16 +410,6 @@ Announcements from the last weeks, each with the original source and a short ana
 - **2026-11-17** · [Lightspark Agent Accounts: A payment account for AI agents](https://www.lightspark.com/news/lightspark/introducing-lightspark-agent-accounts) · [Analysis](https://www.agentic-commerce.sh/en/news/lightspark-agent-accounts/)
 - **2026-11-17** · [Klarna tests AI shopping in WhatsApp and iMessage](https://investors.klarna.com/News--Events/news/news-details/2026/From-returns-to-restaurant-bookings-Klarnas-AI-assistant-finds-the-best-product--price-buys-it-for-you-and-you-dont-pay-until-it-arrives-2026-AsJ__j3bx3/default.aspx) · [Analysis](https://www.agentic-commerce.sh/en/news/klarna-ai-assistant-whatsapp-imessage/)
 - **2026-11-17** · [Gemini Tasks can shop with Google Pay in the US](https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/) · [Analysis](https://www.agentic-commerce.sh/en/news/gemini-tasks-google-pay-shopping/)
-- **2026-11-13** · [Amazon is considering a global product index for AI search, Reuters reports](https://kelo.com/2026/11/13/exclusive-amazons-plan-to-own-the-worlds-product-data-and-fight-ai-shopping-agents/) · [Analysis](https://www.agentic-commerce.sh/en/news/amazon-world-product-graph/)
-- **2026-11-13** · [ChatGPT Wallet and Business Hub: How OpenAI connects the conversation to the purchase](https://openai.com/index/introducing-chatgpt-wallet/) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-wallet-agent-payments/)
-- **2026-11-13** · [Poppy 1.0: How personal agents work with businesses](https://sierra.ai/uk/blog/releasing-poppy) · [Analysis](https://www.agentic-commerce.sh/en/news/poppy-personal-agent-protocol-1-0/)
-- **2026-11-12** · [Replit gives its agent business shopping and advertising tasks](https://replit.com/blog/replit-agent-ads-commerce) · [Analysis](https://www.agentic-commerce.sh/en/news/replit-agent-purchasing-google-ads/)
-- **2026-11-12** · [Squaremates: An agent takes on work across a merchant’s business](https://squareup.com/us/en/press/introducing-squaremates) · [Analysis](https://www.agentic-commerce.sh/en/news/square-squaremates-seller-agent/)
-- **2026-11-12** · [J.Crew and Claude: A shopping assistant puts complete outfits together](https://claude.com/resources/articles/j-crew-style-advisor-with-claude) · [Analysis](https://www.agentic-commerce.sh/en/news/jcrew-style-advisor-claude/)
-- **2026-11-11** · [Digital Fairness Act: What the EU proposal means for shopping agents and merchants](https://commission.europa.eu/document/download/0575d59f-554f-4a9e-b54b-e6b717175809_en?filename=Proposal+for+a+Digital+Fairness+Act_0.pdf) · [Analysis](https://www.agentic-commerce.sh/en/news/digital-fairness-act-shopping-agents/)
-- **2026-11-10** · [The End of Software as We Know It](https://www.linkedin.com/pulse/end-software-we-know-stefan-hamann-z81he/) · [Analysis](https://www.agentic-commerce.sh/en/news/holodeck/)
-- **2026-11-10** · [mate brings a shopping agent into the messaging thread](https://www.einnews.com/pr_news/955148658/mate-launches-text-based-ai-shopping-agent-ahead-of-black-friday) · [Analysis](https://www.agentic-commerce.sh/en/news/mate-shopping-agent-chat/)
-- **2026-11-10** · [ChatGPT Business Hub: Business Agents expand beyond the US](https://openai.com/index/introducing-businesses-chatgpt/) · [Analysis](https://www.agentic-commerce.sh/en/news/chatgpt-business-agents-outside-us/)
 
 ## Books and long reads
 
