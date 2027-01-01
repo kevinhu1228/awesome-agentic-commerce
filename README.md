@@ -2,7 +2,7 @@
 
 > A curated list of the protocols, SDKs, payment providers, open source implementations, research and current developments behind agentic commerce: AI agents that discover, compare and buy on behalf of people and businesses ([what is agentic commerce?](https://www.agentic-commerce.sh/en/guides/what-is-agentic-commerce/)). Updated daily. Vendor-neutral: it covers protocols, payments, agents, research and standards, not shop systems.
 
-Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-28**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-29**.
+Every protocol entry links to its specification, repository, licence and released version, and was checked against the published sources on **2026-12-28**. The list is generated from the data behind [agentic-commerce.sh](https://www.agentic-commerce.sh/), where each protocol has a full profile with an example flow and sources. Last updated: **2026-12-30**.
 
 ## Contents
 
@@ -304,6 +304,8 @@ Where the open standards behind agentic commerce are developed.
 
 Announcements from the last weeks, each with the original source and a short analysis for merchants.
 
+- **2026-12-30** · [Target says its AI traffic grew more than 800% in a year. One number is missing](https://corporate.target.com/news-features/article/2026/12/target-technology-innovation) · [Analysis](https://www.agentic-commerce.sh/en/news/target-ai-traffic-800-percent-ask-target/)
+- **2026-12-29** · [FCA survey: only 18% of UK adults are comfortable letting an AI agent buy, even with their approval](https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf) · [Analysis](https://www.agentic-commerce.sh/en/news/fca-ai-agents-survey-uk-shoppers-approval/)
 - **2026-12-29** · [ABB Bank’s AI assistant now sells electronics: customers in Azerbaijan search and pay with Mastercard Agent Pay in their banking app](https://abb-bank.az/en/xeberler/abb-ve-mastercard-regionda-ilk-agent-esasli-alis-veris-ve-odenis-xidmetini-teqdim-edir) · [Analysis](https://www.agentic-commerce.sh/en/news/abb-bank-mastercard-agent-pay-ai-shopping/)
 - **2026-12-25** · [Who pays when an AI agent orders the wrong thing? In Japan, a proposal starts with the AI provider, and shops can owe a share](https://docs.jpai.or.jp/Personal_AI_Agenda_2026_JPAIF.pdf) · [Analysis](https://www.agentic-commerce.sh/en/news/jpaif-japan-ai-agent-wrong-order-liability/)
 - **2026-12-24** · [India asks who is responsible when an AI agent goes too far: what the consultation means for merchants](https://innovateindia.mygov.in/ai-consultation/) · [Analysis](https://www.agentic-commerce.sh/en/news/india-ai-agent-liability-consultation-payments/)
